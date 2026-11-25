@@ -1,0 +1,13 @@
+# Pastas locais e documentos de apoio
+Documentos/*
+
+# Ambiente virtual e caches Python
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Arquivos grandes gerados/baixados automaticamente pelo pipeline
+dados/brutos/*.zip
+dados/tratados/fato_despesas_2024.csv
