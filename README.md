@@ -10,8 +10,8 @@
 ## Integrantes do Grupo 8
 
 - **Felipe Rocha Martins** — `2313096`
-- **Gabriel Weidlich Santos** — `XXXXXXX`
-- **Adriel Fernandes Campo** — `XXXXXXX`
+- **Gabriel Weidlich Santos** — `2310272`
+- **Adriel Fernandes Campo** — `2310107`
 
 ---
 
