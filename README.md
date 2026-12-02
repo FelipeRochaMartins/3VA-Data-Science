@@ -13,6 +13,7 @@
 - **Gabriel Weidlich Santos** — `2310272`
 - **Adriel Fernandes Campo** — `2310107`
 - **Rafael SoutoSena** — `2310095`
+- **Davi Maestri** - `2311143`
 
 ---
 
