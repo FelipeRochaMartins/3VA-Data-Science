@@ -34,10 +34,13 @@
 ├── requirements.txt
 ├── dados/
 │   ├── brutos/                      # Caches das APIs e download automático do Ano-2024.json.zip
-│   └── tratados/                    # Tabelas tratadas (dimensões, resumos e fato gerada no ETL)
+│   ├── tratados/                    # Tabelas tratadas (dimensões, resumos e fato gerada no ETL)
+│   └── projeto.db                   # Banco relacional SQLite gerado na Etapa 2 (CP2)
 ├── notebooks/
-│   └── 01_extracao_integracao.ipynb # Extração, limpeza, harmonização de chaves e merges validados
-├── sql/                             # Consultas SQLite (CP2)
+│   ├── 01_extracao_integracao.ipynb # Extração, limpeza, harmonização de chaves e merges validados
+│   └── 02_etl_sql.ipynb             # Carga no SQLite e primeiras consultas SQL (CP2)
+├── sql/
+│   └── consultas.sql                # Consultas SQL documentadas (CP2)
 ├── figuras/                         # Gráficos e painel final (CP3)
 └── docs/                            # Dicionário de dados, diagrama, resumo executivo e slides (CP3 / Final)
 ```
@@ -70,3 +73,11 @@ Abra `notebooks/01_extracao_integracao.ipynb` no Jupyter/VS Code selecionando o 
 ```
 
 > **Nota:** O arquivo `Ano-2024.json.zip` (~9,5 MB) é baixado automaticamente para `dados/brutos/` caso não esteja presente localmente, e o notebook gera `dados/tratados/fato_despesas_2024.csv` junto às tabelas de dimensão e resumo estadual.
+
+### 3. Executar o notebook da Etapa 2 (CP2)
+
+Com os dados tratados gerados em `dados/tratados/`, execute `notebooks/02_etl_sql.ipynb` para criar `dados/projeto.db` e rodar as consultas SQL:
+
+```powershell
+.venv\Scripts\python.exe -m nbconvert --to notebook --execute --inplace notebooks/02_etl_sql.ipynb
+```
