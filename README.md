@@ -11,7 +11,7 @@
 
 - **Felipe Rocha Martins** — `2313096`
 - **Gabriel Weidlich Santos** — `XXXXXXX`
-- **Adriel Fernandes Campo** — `XXXXXXX`
+- **Adriel Fernandes Campo** — `2310107`
 
 ---
 
